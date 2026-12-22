@@ -1,0 +1,19 @@
+[package]
+name = "rme-data"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Client, item and materials data loaders for RME in Rust"
+
+[dependencies]
+quick-xml.workspace = true
+lzma-rs.workspace = true
+flate2.workspace = true
+serde_json.workspace = true
+rme-core.workspace = true
+rme-otbm.workspace = true
+rusqlite.workspace = true
+
+[lints]
+workspace = true

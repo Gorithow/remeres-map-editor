@@ -1,0 +1,10 @@
+[package]
+name = "rme-otbm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Lossless OTBM node-tree parser and writer for the Rust Remere's Map Editor rewrite"
+
+[lints]
+workspace = true

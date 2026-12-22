@@ -1,0 +1,20 @@
+[package]
+name = "rme-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Command-line tools for inspecting OTBM maps during the Rust RME rewrite"
+
+[dependencies]
+rme-core.workspace = true
+rme-data.workspace = true
+rme-editor.workspace = true
+rme-lua.workspace = true
+rme-otbm.workspace = true
+
+[dev-dependencies]
+image.workspace = true
+
+[lints]
+workspace = true
