@@ -1,0 +1,19 @@
+[package]
+name = "rme-lua"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+mlua.workspace = true
+rme-core.workspace = true
+rme-data.workspace = true
+rme-editor.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ureq.workspace = true
+image.workspace = true
+
+[lints]
+workspace = true

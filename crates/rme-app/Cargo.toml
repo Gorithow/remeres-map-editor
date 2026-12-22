@@ -1,0 +1,25 @@
+[package]
+name = "rme-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Desktop GUI for the Rust Remere's Map Editor rewrite"
+
+[dependencies]
+eframe.workspace = true
+image.workspace = true
+egui.workspace = true
+egui_glow.workspace = true
+glow.workspace = true
+rfd.workspace = true
+rme-core.workspace = true
+rme-data.workspace = true
+rme-editor.workspace = true
+rme-otbm.workspace = true
+rme-lua.workspace = true
+rme-live.workspace = true
+
+
+[lints]
+workspace = true

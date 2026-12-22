@@ -1,0 +1,13 @@
+[package]
+name = "rme-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Semantic map model for the Rust Remere's Map Editor rewrite"
+
+[dependencies]
+rme-otbm.workspace = true
+
+[lints]
+workspace = true

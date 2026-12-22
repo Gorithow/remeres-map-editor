@@ -1,0 +1,15 @@
+[package]
+name = "rme-editor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Headless editing operations, selection, brushes and undo history for RME in Rust"
+
+[dependencies]
+rme-core.workspace = true
+rme-data.workspace = true
+image.workspace = true
+
+[lints]
+workspace = true

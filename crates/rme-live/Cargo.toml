@@ -1,0 +1,15 @@
+[package]
+name = "rme-live"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+rme-core.workspace = true
+rme-otbm.workspace = true
+# Update check HTTP (the original's wxURL); same agent as the Lua http API.
+ureq.workspace = true
+
+[lints]
+workspace = true

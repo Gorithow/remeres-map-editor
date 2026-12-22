@@ -1,0 +1,53 @@
+[workspace]
+members = [
+    "crates/rme-otbm",
+    "crates/rme-core",
+    "crates/rme-editor",
+    "crates/rme-data",
+    "crates/rme-cli",
+    "crates/rme-app",
+    "crates/rme-lua",
+    "crates/rme-live",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+rust-version = "1.74"
+
+[workspace.dependencies]
+eframe = "0.32"
+egui = "0.32"
+# Light drawer multiply blending (`GL_DST_COLOR`) through egui's
+# glow paint callback; already eframe's default renderer.
+egui_glow = "0.32"
+glow = "0.16"
+quick-xml = "0.38"
+lzma-rs = "0.3"
+flate2 = "1"
+# Bitmap-to-map image decoding (the original's wxImage PNG/BMP/JPEG).
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "tga"] }
+serde_json = "1"
+serde = "1"
+rfd = "0.15"
+rme-core = { path = "crates/rme-core" }
+rme-data = { path = "crates/rme-data" }
+rme-editor = { path = "crates/rme-editor" }
+rme-otbm = { path = "crates/rme-otbm" }
+rme-lua = { path = "crates/rme-lua" }
+rme-live = { path = "crates/rme-live" }
+# Lua http API (the original's cpr/libcurl); rustls TLS, no system OpenSSL.
+ureq = { version = "2", default-features = false, features = ["tls", "proxy-from-env", "gzip", "native-certs"] }
+# Lua scripting (the original's sol2 + Lua); vendored so no system Lua is needed.
+mlua = { version = "0.10", default-features = false, features = ["lua54", "vendored"] }
+# SQLite materials storage (the original's sqlite3 brush database); bundled so no system SQLite is needed.
+rusqlite = { version = "0.32", features = ["bundled"] }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
